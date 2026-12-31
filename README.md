@@ -80,9 +80,7 @@ thanks to @sigi234
 ## Changelog
 
 ### **WORK IN PROGRESS**
-- (copilot) Adapter requires node.js >= 22.19.0 now
-- (copilot) Adapter requires node.js >= 22 now
-- (iobroker-bot) Adapter requires node.js >= 20 now.
+- (copilot) Adapter requires node.js >= 22.22.2 now
 <!--
     Placeholder
     ### **WORK IN PROGRESS**
