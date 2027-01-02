@@ -5,16 +5,16 @@
     "news": {
       "1.7.4": {
         "en": "Subscribe to updates of both values (temperature, humidity)",
-        "de": "Abonnieren von Aktualisierungen beider Werte (Temperatur, Feuchtigkeit)",
-        "ru": "Подписаться на обновления обеих ценностей (температура, влажность)",
-        "pt": "Assinar atualizações de ambos os valores (temperatura, umidade)",
-        "nl": "Vertaling:",
-        "fr": "Abonnez-vous aux mises à jour des deux valeurs (température, humidité)",
-        "it": "Iscriviti agli aggiornamenti di entrambi i valori (temperatura, umidità)",
-        "es": "Suscríbete a las actualizaciones de ambos valores (temperatura, humedad)",
-        "pl": "Podpisany do aktualizacji obu wartości (temperatura, wilgotność)",
-        "uk": "Підпишіться на оновлення як значень (температура, вологість)",
-        "zh-cn": "禁止更新这两个价值观(预测、湿度)"
+        "de": "Aktualisierungen beider Werte (Temperatur, Luftfeuchtigkeit) werden abonniert",
+        "ru": "Подписка на обновления обоих значений (температура, влажность)",
+        "pt": "Inscrição nas atualizações de ambos os valores (temperatura, umidade)",
+        "nl": "Abonneren op updates van beide waarden (temperatuur, luchtvochtigheid)",
+        "fr": "Abonnement aux mises à jour des deux valeurs (température, humidité)",
+        "it": "Sottoscrizione degli aggiornamenti di entrambi i valori (temperatura, umidità)",
+        "es": "Suscripción a las actualizaciones de ambos valores (temperatura, humedad)",
+        "pl": "Subskrypcja aktualizacji obu wartości (temperatura, wilgotność)",
+        "uk": "Підписка на оновлення обох значень (температура, вологість)",
+        "zh-cn": "订阅两个值（温度、湿度）的更新"
       },
       "1.7.3": {
         "en": "Removed erroneous chars from HTML",
@@ -92,26 +92,28 @@
     "titleLang": {
       "en": "Material Advanced",
       "de": "Material Advanced",
-      "ru": "Расширенный материал",
-      "pt": "Material Avançado",
-      "nl": "Materiaal geavanceerd",
-      "fr": "Matériel avancé",
-      "it": "Materiale avanzato",
-      "es": "Material avanzado",
-      "pl": "Materiał zaawansowany",
-      "zh-cn": "材料先进"
+      "ru": "Material Advanced",
+      "pt": "Material Advanced",
+      "nl": "Material Advanced",
+      "fr": "Material Advanced",
+      "it": "Material Advanced",
+      "es": "Material Advanced",
+      "pl": "Material Advanced",
+      "uk": "Material Advanced",
+      "zh-cn": "Material Advanced"
     },
     "desc": {
-      "en": "This Adapter provides standardized Widgets for vis in ioBroker. Lots of different predifined widgets",
-      "de": "Dieser Adapter bietet standardisierte Widgets für vis in ioBroker. ",
-      "ru": "Этот адаптер предоставляет стандартизированные виджеты для vis в ioBroker. ",
-      "pt": "Este adaptador fornece Widgets padronizados para visualização no ioBroker. ",
-      "nl": "Deze adapter biedt gestandaardiseerde widgets voor vis in ioBroker. ",
-      "fr": "Cet adaptateur fournit des widgets standardisés pour la visibilité dans ioBroker. ",
-      "it": "Questo adattatore fornisce widget standardizzati per vis in ioBroker. ",
-      "es": "Este adaptador proporciona widgets estandarizados para vis in ioBroker. ",
-      "pl": "Ten adapter zapewnia ustandaryzowane widżety dla vis w ioBroker. ",
-      "zh-cn": "该适配器为ioBroker中的vis提供了标准化的小部件。"
+      "en": "This adapter provides standardized widgets for vis in ioBroker. Lots of different predefined widgets.",
+      "de": "Dieser Adapter stellt standardisierte Widgets für vis in ioBroker bereit. Viele verschiedene vordefinierte Widgets.",
+      "ru": "Этот адаптер предоставляет стандартизированные виджеты для vis в ioBroker. Множество различных готовых виджетов.",
+      "pt": "Este adaptador fornece widgets padronizados para o vis no ioBroker. Muitos widgets predefinidos diferentes.",
+      "nl": "Deze adapter biedt gestandaardiseerde widgets voor vis in ioBroker. Veel verschillende vooraf gedefinieerde widgets.",
+      "fr": "Cet adaptateur fournit des widgets standardisés pour vis dans ioBroker. De nombreux widgets prédéfinis différents.",
+      "it": "Questo adattatore fornisce widget standardizzati per vis in ioBroker. Molti widget predefiniti diversi.",
+      "es": "Este adaptador proporciona widgets estandarizados para vis en ioBroker. Muchos widgets predefinidos diferentes.",
+      "pl": "Ten adapter udostępnia ustandaryzowane widżety dla vis w ioBroker. Wiele różnych predefiniowanych widżetów.",
+      "uk": "Цей адаптер надає стандартизовані віджети для vis в ioBroker. Багато різних готових віджетів.",
+      "zh-cn": "该适配器为 ioBroker 中的 vis 提供标准化的小部件。包含多种预定义小部件。"
     },
     "authors": [
       "EdgarM73 <edgar.miller@gmail.com>",

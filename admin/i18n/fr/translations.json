@@ -1,10 +1,10 @@
 {
-    "BoxStyle": "Conception de widget",
+    "BoxStyle": "Design du widget",
     "Instance": "Instance",
-    "cardIconOpen": "Icône ouverte",
+    "cardIconOpen": "Icône pour OUVERT",
     "extraAttr": "extraAttr",
     "group_extraMyset": "extraMyset",
     "htmlText": "htmlText",
-    "myColor": "maCouleur",
+    "myColor": "myColor",
     "myColor_tooltip": "Description de myColor"
 }

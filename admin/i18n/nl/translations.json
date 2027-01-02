@@ -1,10 +1,10 @@
 {
-    "BoxStyle": "Ontwerp van widget",
+    "BoxStyle": "Widgetontwerp",
     "Instance": "Instantie",
-    "cardIconOpen": "Open Icoon",
+    "cardIconOpen": "Pictogram voor OPEN",
     "extraAttr": "extraAttr",
     "group_extraMyset": "extraMyset",
     "htmlText": "htmlText",
-    "myColor": "mijnKleur",
+    "myColor": "myColor",
     "myColor_tooltip": "Beschrijving van myColor"
 }

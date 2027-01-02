@@ -1,10 +1,10 @@
 {
-    "BoxStyle": "Projekt widżetu",
+    "BoxStyle": "Wygląd widżetu",
     "Instance": "Instancja",
-    "cardIconOpen": "Otwórz ikonę",
+    "cardIconOpen": "Ikona dla OTWARTE",
     "extraAttr": "extraAttr",
     "group_extraMyset": "extraMyset",
     "htmlText": "htmlText",
-    "myColor": "mójKolor",
+    "myColor": "myColor",
     "myColor_tooltip": "Opis myColor"
 }

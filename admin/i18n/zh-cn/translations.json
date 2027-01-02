@@ -1,10 +1,10 @@
 {
     "BoxStyle": "小部件设计",
-    "Instance": "例",
-    "cardIconOpen": "开启图示",
+    "Instance": "实例",
+    "cardIconOpen": "“打开”图标",
     "extraAttr": "extraAttr",
     "group_extraMyset": "extraMyset",
     "htmlText": "htmlText",
-    "myColor": "我的颜色",
-    "myColor_tooltip": "myColor的描述"
+    "myColor": "myColor",
+    "myColor_tooltip": "myColor 的描述"
 }
