@@ -12,7 +12,7 @@
 
 ## vis-material-advanced adapter for ioBroker
 
-This Adapter provides standardized Widgets for vis in ioBroker. Lots of different predefined widgets
+This adapter provides standardized widgets for vis in ioBroker. Lots of different predefined widgets.
 
 the basics of this adapter has been created by:
 * (nisio) https://github.com/iobroker-community-adapters/ioBroker.vis-material
@@ -55,7 +55,7 @@ The following options are available in most of the widgets:
     - text-color
     - cardIcon (does not yet make sense everywhere, e.g. dimmer)
     - opacity color (the standard opacity color)
-    - colorizeByValue (depending on some values, the opacity color can be changed e.g. if it is too hot make it red, to cold blue)
+    - colorizeByValue (depending on some values, the opacity color can be changed e.g. if it is too hot make it red, too cold blue)
     - below,above, min, max (the values for colorizeByValue)
     - color-low/high,medium... (the color to use if border is raised)
     - read-only (some widgets can be set to read only mode for display only)
@@ -67,11 +67,11 @@ The following options are available in most of the widgets:
 ### Getting started
 
 install the Adapter and start VIS in Edit mode.
-On the left side, choose vis-material-adapter and then all widgets are shown in preview.
+On the left side, choose vis-material-advanced and then all widgets are shown in preview.
 
 ............. lots of docu missing ......................
 
-**this is example2.png, import it and see it live**
+**this is example2.json, import it and see it live**
 ![](widgets/door_example.png)
 
 **you can import the example.json file into vis**
@@ -81,6 +81,7 @@ thanks to @sigi234
 
 ### **WORK IN PROGRESS**
 - (copilot) Adapter requires node.js >= 22.22.2 now
+- (@Apollon77) Revised all texts and the translations
 <!--
     Placeholder
     ### **WORK IN PROGRESS**

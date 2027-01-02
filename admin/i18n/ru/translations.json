@@ -1,10 +1,10 @@
 {
     "BoxStyle": "Дизайн виджета",
-    "Instance": "Инстанция",
-    "cardIconOpen": "Открыть значок",
+    "Instance": "Экземпляр",
+    "cardIconOpen": "Иконка для ОТКРЫТО",
     "extraAttr": "extraAttr",
     "group_extraMyset": "extraMyset",
     "htmlText": "htmlText",
-    "myColor": "Мой цвет",
+    "myColor": "myColor",
     "myColor_tooltip": "Описание myColor"
 }
